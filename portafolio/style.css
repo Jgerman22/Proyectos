@@ -48,6 +48,7 @@ h4 {
 
 h1 {
   font-size: 32px;
+
 }
 
 h2 {
@@ -107,6 +108,7 @@ ul {
   background: var(--color-header);
   border-bottom: 1px solid var(--color-borde);
   padding: 24px 0;
+  
 }
 
 .header__container {
@@ -128,6 +130,7 @@ ul {
 .header__tagline {
   color: var(--color-texto);
   font-size: 14px;
+
 }
 
 /* ===========================================
@@ -259,6 +262,7 @@ ul {
   background: var(--color-acento);
   color: var(--color-texto-sobre-acento);
   border-color: var(--color-acento);
+  background:linear-gradient(to left, #38b543, #3498db) 
 }
 
 .button--primary:hover {
@@ -385,6 +389,7 @@ ul {
      =========================================== */
 .projects {
   padding: 64px 0;
+  background: linear-gradient(to left,#3498db, #38b543);
 }
 
 .projects__container {
@@ -428,6 +433,7 @@ ul {
 .project--featured {
   border: 2px solid var(--color-acento);
   position: relative;
+  
 }
 
 .project__badge {
@@ -509,6 +515,7 @@ ul {
 .skills__title {
   text-align: center;
   margin-bottom: 16px;
+   
 }
 
 .skills__subtitle {
@@ -540,7 +547,7 @@ ul {
 }
 
 .skill__progress {
-  background-color: var(--color-acento);
+  background: linear-gradient(to left, #38b543,#3498db);
   height: 100%;
   position: absolute;
   top: 0;
@@ -549,6 +556,7 @@ ul {
 
 .skill__progress--html {
   width: 75%;
+  
 }
 
 .skill__progress--css {
