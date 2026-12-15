@@ -259,10 +259,9 @@ ul {
 }
 
 .button--primary {
-  background: var(--color-acento);
+  background: linear-gradient(to left, #38b543, #3498db);
   color: var(--color-texto-sobre-acento);
   border-color: var(--color-acento);
-  background:linear-gradient(to left, #38b543, #3498db) 
 }
 
 .button--primary:hover {
@@ -348,6 +347,7 @@ ul {
      =========================================== */
 .values {
   margin-top: 48px;
+  background: linear-gradient(to left, #38b543, #3498db);
 }
 
 .values__title {
