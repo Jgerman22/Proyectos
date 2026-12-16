@@ -173,7 +173,8 @@ ul {
   display: inline-block;
   color: var(--color-texto);
   font-weight: 600;
-  background-color: #000000;
+  background-image: url(imagen.jpg);
+  background-position: to right;
   border-radius: 20px;
 }
 
