@@ -110,7 +110,6 @@ ul {
   background: var(--color-header);
   border-bottom: 1px solid var(--color-borde);
   padding: 24px 0;
-  background-image: url(imagen.jpg); /* se ve mientras carga el video */
   background-size: cover;
   background-position: center;
   position: relative;   /* el video se acomoda respecto al header */
@@ -134,6 +133,7 @@ ul {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
+  
 }
 
 .header__brand {
@@ -173,7 +173,7 @@ ul {
   display: inline-block;
   color: var(--color-texto);
   font-weight: 600;
-  background-image: url(imagen.jpg);
+  background-image: url(/portafolio/multimedia/imagen.jpg);
   background-position: to right;
   border-radius: 20px;
 }
@@ -199,7 +199,7 @@ ul {
   /* cielo estrellado con una capa violeta encima para que combine con el video */
   background-image:
     linear-gradient(rgba(14, 10, 48, 0.55), rgba(43, 22, 82, 0.6)),
-    url(imagen.jpg);
+    url(/portafolio/multimedia/imagen.jpg);
   background-size: cover;
   background-position: center;
   background-attachment: fixed;  /* la imagen se queda quieta al hacer scroll */
