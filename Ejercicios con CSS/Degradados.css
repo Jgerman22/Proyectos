@@ -1,6 +1,6 @@
 div {
-    width: 200px;
-    height: 100px;
+    width: 400px;
+    height: 200px;
     margin:10px;
     padding:20px;
     color: white;
@@ -33,3 +33,4 @@ div {
 .multiple {
     background: radial-gradient( at top left, orange, yellow, green, blue);
 }
+
