@@ -3,17 +3,22 @@
    Para cambiar de tema, cambia solo estos valores.
    =========================================== */
 :root {
-  --color-fondo: linear-gradient(135deg, #2b2652, #06051b);  /* azul índigo del video */
+  --color-fondo: linear-gradient(135deg, #2b2652, #06051b);
+  /* azul índigo del video */
   --color-header: rgba(14, 10, 48, 0.6);
-  --color-superficie: rgba(114, 83, 173, 0.15);   /* violeta transparente */
+  --color-superficie: rgba(114, 83, 173, 0.15);
+  /* violeta transparente */
   --color-superficie-2: rgba(114, 83, 173, 0.35);
   --color-borde: rgba(192, 132, 252, 0.25);
   --color-titulo: #ffffff;
-  --color-texto: #e4dcff;          /* lavanda claro */
+  --color-texto: #e4dcff;
+  /* lavanda claro */
   --color-texto-suave: #a99cd0;
-  --color-acento: #c084fc;         /* violeta de las partículas */
+  --color-acento: #c084fc;
+  /* violeta de las partículas */
   --color-texto-sobre-acento: #0e0a30;
-  --color-degradado: linear-gradient(to right, #7c3aed, #c026d3);  /* violeta a magenta */
+  --color-degradado: linear-gradient(to right, #7c3aed, #c026d3);
+  /* violeta a magenta */
 }
 
 /* ===========================================
@@ -48,23 +53,31 @@ h4 {
   color: var(--color-titulo);
 }
 
-h1 {
-  font-size: 32px;
 
+
+/* Tamaños fluidos con clamp(mínimo, preferido, máximo).
+   Cada nivel es más pequeño que el anterior para respetar la jerarquía. */
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  /* 32px → 48px */
+  margin-bottom: 10px;
 }
 
 h2 {
-  font-size: 28px;
-  margin-top: 48px;
+  font-size: clamp(1.625rem, 4vw, 2.25rem);
+  /* 26px → 36px */
+  margin-bottom: 10px;
 }
 
 h3 {
-  font-size: 24px;
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  /* 20px → 24px */
   margin-top: 32px;
 }
 
 h4 {
-  font-size: 18px;
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  /* 16px → 18px */
   margin-top: 24px;
 }
 
@@ -112,8 +125,10 @@ ul {
   padding: 24px 0;
   background-size: cover;
   background-position: center;
-  position: relative;   /* el video se acomoda respecto al header */
-  overflow: hidden;     /* corta lo que sobre del video */
+  position: relative;
+  /* el video se acomoda respecto al header */
+  overflow: hidden;
+  /* corta lo que sobre del video */
 }
 
 /* Video de fondo que cubre solo el header */
@@ -123,17 +138,19 @@ ul {
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;    /* llena el header sin deformarse */
+  object-fit: cover;
+  /* llena el header sin deformarse */
   z-index: 0;
 }
 
 .header__container {
-  position: relative;   /* pone el texto y el menú por encima del video */
+  position: relative;
+  /* pone el texto y el menú por encima del video */
   z-index: 1;
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
-  
+
 }
 
 .header__brand {
@@ -173,8 +190,8 @@ ul {
   display: inline-block;
   color: var(--color-texto);
   font-weight: 600;
-  background-image: url(/portafolio/multimedia/imagen.jpg);
-  background-position: to right;
+  background-image: url(multimedia/imagen.jpg);
+  background-position: right;
   border-radius: 20px;
 }
 
@@ -199,10 +216,11 @@ ul {
   /* cielo estrellado con una capa violeta encima para que combine con el video */
   background-image:
     linear-gradient(rgba(14, 10, 48, 0.55), rgba(43, 22, 82, 0.6)),
-    url(/portafolio/multimedia/imagen.jpg);
+    url(multimedia/imagen.jpg);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;  /* la imagen se queda quieta al hacer scroll */
+  background-attachment: fixed;
+  /* la imagen se queda quieta al hacer scroll */
 }
 
 /* ===========================================
@@ -221,7 +239,7 @@ ul {
 }
 
 .hero__title {
-  font-size: 48px;
+  /* sin font-size propio: es un h2, así que usa el clamp() de h2 */
   color: var(--color-titulo);
   margin-bottom: 16px;
 }
@@ -291,6 +309,14 @@ ul {
   background: var(--color-degradado);
   color: var(--color-titulo);
   border-color: var(--color-acento);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.button--primary:hover {
+ transform: scale(1.2);
 }
 
 .button--primary:hover {
@@ -303,6 +329,13 @@ ul {
   background: transparent;
   color: var(--color-titulo);
   border-color: var(--color-borde);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button--secondary {
+ transform: scale(1.2);
 }
 
 .button--secondary:hover {
@@ -354,7 +387,7 @@ ul {
   padding: 24px;
   margin: 32px 0;
   border-left: 4px solid var(--color-acento);
-  
+
 }
 
 .quote__text {
@@ -418,7 +451,7 @@ ul {
      =========================================== */
 .projects {
   padding: 64px 0;
-  
+
 }
 
 .projects__container {
@@ -462,7 +495,7 @@ ul {
 .project--featured {
   border: 2px solid var(--color-acento);
   position: relative;
-  
+
 }
 
 .project__badge {
@@ -474,7 +507,7 @@ ul {
   text-transform: uppercase;
   display: inline-block;
   margin-bottom: 16px;
-  
+
 }
 
 .project__title {
@@ -496,7 +529,7 @@ ul {
 
 .certificaciones__lista {
 
-border-radius: 20px;
+  border-radius: 20px;
 }
 
 
@@ -551,7 +584,7 @@ border-radius: 20px;
 .skills__title {
   text-align: center;
   margin-bottom: 16px;
-   
+
 }
 
 .skills__subtitle {
@@ -592,7 +625,7 @@ border-radius: 20px;
 
 .skill__progress--html {
   width: 75%;
-  
+
 }
 
 .skill__progress--css {
